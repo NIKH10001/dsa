@@ -1,0 +1,18 @@
+div{
+    background-color:red;
+}
+form{
+    background-color: blue;
+}
+input{
+    background-color:inherit;
+}
+button:hover{
+    background-color: blanchedalmond;
+}
+.a{
+    background-color:yellow;
+}
+h2:hover{
+   text-decoration:underline;
+}

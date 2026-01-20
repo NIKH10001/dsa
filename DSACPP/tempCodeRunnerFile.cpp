@@ -1,0 +1,1 @@
+length STRING IN ARRAY

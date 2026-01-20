@@ -1,0 +1,27 @@
+div{
+    background-color: yellow;
+}
+/* form{
+    background-color: brown;
+} */
+input{
+    background-color: inherit;
+}
+button{
+    background-color: inherit;
+}
+button:hover{
+    background-color: red;
+}
+/* #nik{
+     background-color: red;
+} */
+h1{
+     background-color: rgb(40, 173, 53)/* !important; */
+}
+#nik{
+     background-color: red;
+}
+p::selection{
+    color:red;
+}

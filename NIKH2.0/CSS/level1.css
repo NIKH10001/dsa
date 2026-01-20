@@ -1,0 +1,112 @@
+ /* h1
+ {
+    color:red;
+    background-color:grey;
+ }
+ h2{
+    color:blue; 
+ }
+ p{
+    color:yellow;
+    background:black;
+ }
+ button{
+    color:purple;
+    background-color:green;
+ } */
+
+
+
+/*  
+ h1{
+    color:orange;
+ }
+ p{
+    color:black;
+    background-color:white;
+ }
+ button{
+    color:white;background-color:blue;
+ } */
+
+
+
+
+ /* COLOR SYSTEM */
+ /* H1{
+       color:rgb(255,0,0);  
+ }
+ h2{
+       color:rgb(255,255,0)
+ } */
+  /* div{
+    color:#ff00ff
+  } */
+
+
+  /* TEXT ALIGN */
+   /* h1{
+      text-align:center;
+   }
+   h2{
+      text-align:end;
+      border:solid;
+      width:100%;
+   } */
+
+
+   /* FONT WEIGHT
+   P{
+      font-weight:800;
+   }
+  
+
+   /* text decoration */
+   /* h1{
+      text-decoration:underline;
+      text-decoration:red underline;
+   }
+    h2{
+      text-decoration:underline;
+      text-decoration:double red underline; */
+
+   /* }
+   
+    /* a{
+      text-decoration:none;
+    } */ 
+
+
+    /* lINE HEIGHT */
+    /* P{
+      line-height:5;
+    } */
+
+
+    /* LETTER SPACING
+    H1{
+      letter-spacing:5px;
+    } */
+
+    /* font-size
+   p{
+      font-size:50px;
+   } */
+
+
+
+
+   /* //PRACTICE QUESTION */
+   H1{
+      font-family:league spartan;
+      color:#ffa511;
+      text-align:center;  
+      font: size 55px;
+      font-weight:900;
+      letter-spacing:5px;
+      line-height:1.5;
+      text-decoration:teal double underline;
+      text-transform:uppercase;
+
+   }
+   

@@ -1,0 +1,117 @@
+#login{
+    background-color:green;
+}
+#signup{
+    background-color:blue;
+}
+h1{
+    color:red;
+}
+.upvote{
+    background-color:green;
+}
+.post{
+    background-color: red;
+}
+.orange{
+    background-color: orange;
+}
+#nikid{
+    color:blue;
+
+}
+div[id="nikid"] p{
+ color:blueviolet;
+}
+p a{
+    background-color:aqua;
+}
+.post a{
+    background-color: blueviolet;
+}
+nav a{ 
+    color:chartreuse;
+} */
+ p+h3{
+    text-decoration:red underline;
+}
+div input:{
+    background-color:aquamarine;
+}
+
+div>input{
+    background-color:white;
+}
+input[type="text"]{
+    color:rgb(135, 222, 221);
+}
+input[type="password"]{
+    color:yellowgreen;
+}
+p:hover{
+    background:rgb(40, 40, 163);
+}
+p:active{
+    font-weight:bold;
+    color:green;
+}
+div:nth-of-type(2){
+    background-color:cadetblue;
+}
+p a{
+     color: purple;
+}
+div li a{
+    background-color:greenyellow;
+}
+  .b a{
+    background-color:greenyellow;
+ }
+ nav ul li{
+    color:brown;
+ }
+  .c{
+    color:fuchsia;
+ }
+ p+h3{
+    text-decoration:underline;
+ }
+ div>input{
+    background-color:antiquewhite;
+ }
+ .upvote+button{
+    background-color: aqua;
+ }
+.Answer{
+    background-color: rgb(173, 5, 69);
+ }
+ 
+
+  input[type="text"]{
+  color:blue;
+  }
+  input[type="password"]{
+    color:red;
+  }
+   
+  h1::first-letter{
+    color:blueviolet;
+  }
+  p::first-line{
+    color:red;
+  }
+  p::selection{
+    color:green;
+  }
+  button:hover{
+    color:brown;
+  } 
+  h3{
+    background-color: aquamarine;
+  }
+  h3{
+    background-color:red;
+  }
+  #h3{
+    background-color: blueviolet;
+  }

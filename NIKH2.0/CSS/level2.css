@@ -1,0 +1,107 @@
+/* UNIVERSAL SELECTOR */
+   *{
+    background-color:whitesmoke;
+    } 
+
+
+
+
+/* SAME COLOR TOH MULTIPLE TGA */
+   H3,H1{
+    COLOR:PURPLE;
+  }
+
+
+/* id selector */
+    #login{
+        background-color:red;
+    }
+    #signup{
+        background-color:pink;
+        color:white;
+    }
+
+
+/* 
+CLASSOPERATOR */
+    .upvote{
+        background-color:green;
+        color:aliceblue;
+    }
+    
+
+/* both method are same */
+    /* #myid{
+        color:red;
+    } */
+    div[id="myid"] p{
+        color :yellow;
+    }
+
+
+
+
+    /* DESCENDANT SELECTOR */
+/* p a{
+    color:purple;
+    background-color: blanchedalmond;
+} */
+.post a{
+    color:yellowgreen;
+    background-color:beige
+}
+nav ul li{
+    color:red;
+}
+
+
+
+/* ADJACENT SIBLIB COMBINAOTR */
+P+H3{
+    text-decoration:underline;
+}
+.upvote+button{
+    background-color: aliceblue;
+}
+
+
+/* CHILD COBINAOTR */
+div>input{
+    background-color:aquamarine;
+}
+
+
+/* ATTRIBUTE SELECTOR */
+input[type="text"]{
+COLOR:RED;
+}
+input[type="PASSWORD"]{
+COLOR :GREEN;
+}
+INPUT[TYPE]{
+    background-color: ghostwhite;
+} 
+
+
+
+/* PESEUDO CLASS */
+/* HOVER */
+BUTTON:hover{
+    background-color:coral;
+}
+h3:hover{
+    text-decoration:none;
+}
+/* ACTIVE */
+button:active{
+    background-color:black;
+    color:white;
+}
+p:active{
+    font-weight:bold;
+    color:black;
+}
+ input[type="radio"]:checked+label{
+    color:red;
+    font-weight:bold
+ }

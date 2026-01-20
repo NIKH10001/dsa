@@ -1,0 +1,90 @@
+div{
+    height:200px;
+    width:500px;
+}
+
+/* border  */
+  div{
+    height: 200px;
+    width:500px;
+    background-color:red;
+    border-width : 20px;
+    border-color:yellow;
+    border-style:dotted;
+    padding-left:50px;
+    /* margin:30px; */
+ }
+
+  /* .a{
+    height: 200px;
+    width:500px;
+    background-color:green;
+    border-width:5px;
+    border-color:black;
+    border-style:solid ;
+ } */
+/* h1{
+    border-width: 5px;
+    border-radius: 20px;
+    border-color: blue;
+    border-style: solid;
+    border-top: 10px black dashed;
+    margin:25px;
+} */
+
+/* border-shorthand */
+/* .a{
+    height: 200px;
+    width:500px;
+    background-color:blue;
+    border: 10px black solid;
+      border-left: 10px black dashed;
+
+ } */
+
+
+
+ /* border-sldes
+.a{
+    height: 200px;
+    width:500px;
+    background-color:blue;
+    border: 10px black solid;
+      border-left: 10px black dashed;
+
+ } */
+
+
+ /* border radius */
+ /* border */
+
+
+ /* padding */
+ /* .a{
+    height: 200px;
+    width:500px;
+    background-color:blue;
+    border: 10px black solid;
+      border-left: 10px black dashed;
+    padding-left:30px;
+    
+ } */
+
+ button{
+  border-radius:25px;
+  padding:30px;
+  /* padding-left: 20px;
+  padding-right: 20px; */
+ }
+
+
+ /* MARGIN */
+ .a{
+    height: 200px;
+    width:500px;
+    background-color:blue;
+    border: 10px black solid;
+      border-left: 10px black dashed;
+    margin: 10PX 20PX 30PX;
+ } 
+
